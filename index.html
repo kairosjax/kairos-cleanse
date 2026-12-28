@@ -123,6 +123,7 @@
       .boton:hover, .boton:focus-visible { background: var(--olivo-oscuro); transform: translateY(-1px); }
       .precio-hero { font-family: "Cormorant Garamond", serif; font-size: 1.5rem; color: var(--cafe); }
       .precio-hero small { display: block; font-family: "Jost", sans-serif; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--cafe-suave); }
+      .precio-hero .desglose-hero { display: block; font-family: "Jost", sans-serif; font-size: .88rem; line-height: 1.5; color: var(--cafe-suave); margin-top: 4px; max-width: 26em; }
       .hero-foto { margin: 0; }
       .hero-foto img {
         width: 100%;
@@ -284,6 +285,9 @@
       .boton-claro { background: var(--crema); color: var(--olivo-oscuro); }
       .boton-claro:hover, .boton-claro:focus-visible { background: var(--blanco); }
       .bajo-boton { font-size: .95rem; margin-top: 18px; color: #d8dcb4; }
+      .desglose { max-width: 430px; margin: 0 auto 28px; text-align: left; border-top: 1px solid rgba(244, 238, 225, .35); padding-top: 14px; }
+      .desglose p { display: flex; justify-content: space-between; gap: 18px; margin: 6px 0; font-size: 1rem; max-width: none; }
+      .desglose .desglose-total { border-top: 1px solid rgba(244, 238, 225, .35); margin-top: 12px; padding-top: 12px; font-weight: 600; color: var(--blanco); font-size: 1.1rem; }
 
       footer {
         border-top: 1px solid var(--linea);
@@ -363,8 +367,8 @@
               acompañándote en cada paso.
             </p>
             <div class="hero-cta">
-              <a class="boton" href="#empezar" data-i18n="quiero">Quiero empezar</a>
-              <p class="precio-hero">$135<small data-i18n="impuesto">+ impuesto de venta</small></p>
+              <a class="boton" href="https://buy.stripe.com/6oUbJ3fai4fF5Cu5ZL5gc01" target="_blank" rel="noopener" data-i18n="quiero">Quiero empezar</a>
+              <p class="precio-hero">$148.50<small data-i18n="impuesto">Total a pagar</small><span class="desglose-hero" data-i18n="desgloseHero">$135 programa + $10.13 impuesto (7.5%) + $3.37 fee de Stripe (2.5%)</span></p>
             </div>
           </div>
           <figure class="hero-foto">
@@ -469,9 +473,15 @@
             <p class="marca">Kairos Cleanse</p>
             <h2 id="precio" data-i18n="precioTitulo">Hermosa, <em>empezamos cuando tú digas</em></h2>
             <p data-i18n="precioP">Tres días, cinco jugos diarios y mi acompañamiento en cada paso.</p>
-            <p class="precio-grande">$135</p>
-            <p class="precio-detalle" data-i18n="precioDetalle">Programa completo de tres días · más impuesto de venta</p>
-            <a class="boton boton-claro" href="https://buy.stripe.com/cNi4gB7HQ3bB9SK5ZL5gc00" target="_blank" rel="noopener" data-i18n="quiero">Quiero empezar</a>
+            <p class="precio-grande">$148.50</p>
+            <p class="precio-detalle" data-i18n="precioDetalle">Total a pagar · programa completo de tres días</p>
+            <div class="desglose" data-i18n="desglose">
+              <p><span>Programa de tres días</span><span>$135.00</span></p>
+              <p><span>Impuesto de venta (7.5%)</span><span>$10.13</span></p>
+              <p><span>Fee de Stripe (2.5%)</span><span>$3.37</span></p>
+              <p class="desglose-total"><span>Total a pagar</span><span>$148.50</span></p>
+            </div>
+            <a class="boton boton-claro" href="https://buy.stripe.com/6oUbJ3fai4fF5Cu5ZL5gc01" target="_blank" rel="noopener" data-i18n="quiero">Quiero empezar</a>
             <p class="bajo-boton" data-i18n="bajoBoton">Recoges en Kairos, 4815 Sweetgrass Pl, Jacksonville.<br />Lun–Sáb 8AM–9PM · Pago seguro con Stripe.<br />Con Dios todo es posible 🙏</p>
           </div>
         </div>
@@ -491,8 +501,8 @@
     </footer>
 
     <div class="barra-movil">
-      <p class="precio-movil">$135<small data-i18n="barraDetalle">+ impuesto · 3 días · 5 jugos diarios</small></p>
-      <a class="boton" href="#empezar" data-i18n="quiero">Quiero empezar</a>
+      <p class="precio-movil">$148.50<small data-i18n="barraDetalle">Total · 3 días · 5 jugos diarios</small></p>
+      <a class="boton" href="https://buy.stripe.com/6oUbJ3fai4fF5Cu5ZL5gc01" target="_blank" rel="noopener" data-i18n="quiero">Quiero empezar</a>
     </div>
 
     <script>
@@ -504,7 +514,8 @@
             h1: "Hermosa, cuídate <em>con propósito</em> en tres días.",
             oferta: "Ayudo a <strong>hermosas ocupadas</strong> a cuidarse con propósito con mi programa de jugos de <strong>tres días, cinco diarios</strong>, conmigo acompañándote en cada paso.",
             quiero: "Quiero empezar",
-            impuesto: "+ impuesto de venta",
+            impuesto: "Total a pagar",
+            desgloseHero: "$135 programa + $10.13 impuesto (7.5%) + $3.37 fee de Stripe (2.5%)",
             altCaja: "Caja Kairos The 3-Day Reset abierta, crema y verde olivo, con Day 1, Day 2 y Day 3, cinco botellas por día: #1 Detox Green, #2 Cashew Milk, #3 Red Infusion, #4 Go Green y #5 Glow Juice",
             captionCaja: "Tu caja de los tres días — cinco jugos frescos por día, listos para tomar.",
             captionMartha: "Martha con su Detox Green, en Kairos.",
@@ -535,11 +546,12 @@
             marthaP3: "Con Dios todo es posible 🙏",
             precioTitulo: "Hermosa, <em>empezamos cuando tú digas</em>",
             precioP: "Tres días, cinco jugos diarios y mi acompañamiento en cada paso.",
-            precioDetalle: "Programa completo de tres días · más impuesto de venta",
+            precioDetalle: "Total a pagar · programa completo de tres días",
+            desglose: "<p><span>Programa de tres días</span><span>$135.00</span></p><p><span>Impuesto de venta (7.5%)</span><span>$10.13</span></p><p><span>Fee de Stripe (2.5%)</span><span>$3.37</span></p><p class=\"desglose-total\"><span>Total a pagar</span><span>$148.50</span></p>",
             bajoBoton: "Recoges en Kairos, 4815 Sweetgrass Pl, Jacksonville.<br />Lun–Sáb 8AM–9PM · Pago seguro con Stripe.<br />Con Dios todo es posible 🙏",
             lema: "Bienestar con propósito.",
             direccion: "Kairos Jax · 4815 Sweetgrass Pl, Jacksonville · Lun–Sáb 8AM–9PM",
-            barraDetalle: "+ impuesto · 3 días · 5 jugos diarios"
+            barraDetalle: "Total · 3 días · 5 jugos diarios"
           },
           en: {
             titulo: "Kairos Cleanse — Take care of yourself with purpose in three days",
@@ -547,7 +559,8 @@
             h1: "Beautiful, take care of yourself <em>with purpose</em> in three days.",
             oferta: "I help <strong>busy, beautiful women</strong> take care of themselves with purpose with my <strong>three-day juice program, five juices a day</strong>, with me by your side every step of the way.",
             quiero: "I want to start",
-            impuesto: "+ sales tax",
+            impuesto: "Total due",
+            desgloseHero: "$135 program + $10.13 tax (7.5%) + $3.37 Stripe fee (2.5%)",
             altCaja: "Open Kairos The 3-Day Reset box, cream and olive green, with Day 1, Day 2 and Day 3, five bottles a day: #1 Detox Green, #2 Cashew Milk, #3 Red Infusion, #4 Go Green and #5 Glow Juice",
             captionCaja: "Your box for all three days — five fresh juices a day, ready to drink.",
             captionMartha: "Martha with her Detox Green, at Kairos.",
@@ -578,11 +591,12 @@
             marthaP3: "With God all things are possible 🙏",
             precioTitulo: "Beautiful, <em>we start whenever you say</em>",
             precioP: "Three days, five juices a day, and my support every step of the way.",
-            precioDetalle: "Full three-day program · plus sales tax",
+            precioDetalle: "Total due · full three-day program",
+            desglose: "<p><span>Three-day program</span><span>$135.00</span></p><p><span>Sales tax (7.5%)</span><span>$10.13</span></p><p><span>Stripe fee (2.5%)</span><span>$3.37</span></p><p class=\"desglose-total\"><span>Total due</span><span>$148.50</span></p>",
             bajoBoton: "Pick up at Kairos, 4815 Sweetgrass Pl, Jacksonville.<br />Mon–Sat 8AM–9PM · Secure payment with Stripe.<br />With God all things are possible 🙏",
             lema: "Wellness with purpose.",
             direccion: "Kairos Jax · 4815 Sweetgrass Pl, Jacksonville · Mon–Sat 8AM–9PM",
-            barraDetalle: "+ tax · 3 days · 5 juices a day"
+            barraDetalle: "Total · 3 days · 5 juices a day"
           }
         };
 
